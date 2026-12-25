@@ -1,0 +1,27 @@
+module Base
+{
+    xuiSkin default
+    {
+        entity ES_BGC_BenchGrinder
+        {
+            LuaWindowClass   = ISEntityWindow,
+            LuaCanOpenWindow = BGC.canOpen,
+            DisplayName      = Bench Grinder,
+            Icon             = Build_Grindstone,
+        }
+    }
+
+    item Mov_BenchGrinder
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_BGC_BenchGrinder,
+            uiEnabled = true,
+        }
+        component CraftBench
+        {
+            Recipes = Grindstone;BGC_BenchGrinder,
+        }
+    }
+}

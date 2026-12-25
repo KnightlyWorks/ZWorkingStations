@@ -1,0 +1,69 @@
+module Base
+{
+    craftRecipe BGC_SharpenBone
+    {
+        time = 100,
+        Tags = BGC_BenchGrinder,
+        category = Carving,
+        xpAward = Carving:10,
+        SkillRequired = Carving:1,
+        NeedToBeLearn = true,
+        MetaRecipe = base:sharpenbone,
+        timedAction = UseGrindingStone,
+        OnCreate = RecipeCodeOnCreate.minorCondition,
+        inputs
+        {
+            item 1 tags[base:saw;base:smallsaw;base:crudesaw;base:sharpknife;base:meatcleaver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.BoneBead_Large;Base.HatchetHead_Bone;Base.SharpBone_Long;Base.SmallAnimalBone] flags[Prop2;AllowDestroyedItem],
+        }
+        outputs
+        {
+            item 1 Base.SharpBoneFragment,
+        }
+    }
+
+    craftRecipe BGC_SharpenLongBone
+    {
+        time = 150,
+        Tags = BGC_BenchGrinder,
+        category = Carving,
+        xpAward = Carving:20,
+        SkillRequired = Carving:2,
+        NeedToBeLearn = true,
+        MetaRecipe = base:sharpenbone,
+        timedAction = UseGrindingStone,
+        OnCreate = RecipeCodeOnCreate.minorCondition,
+        inputs
+        {
+            item 1 tags[base:saw;base:smallsaw;base:crudesaw;base:sharpknife;base:meatcleaver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.AnimalBone;Base.LargeAnimalBone] flags[Prop2;AllowDestroyedItem],
+        }
+        outputs
+        {
+            item 1 Base.SharpBone_Long,
+        }
+    }
+
+    craftRecipe BGC_SharpenJawbone
+    {
+        time = 150,
+        Tags = BGC_BenchGrinder,
+        category = Carving,
+        xpAward = Carving:20,
+        SkillRequired = Carving:2,
+        NeedToBeLearn = true,
+        MetaRecipe = base:sharpenbone,
+        timedAction = UseGrindingStone,
+        OnCreate = RecipeCodeOnCreate.minorCondition,
+        inputs
+        {
+            item 1 tags[base:saw;base:smallsaw;base:crudesaw;base:sharpknife;base:meatcleaver] mode:keep flags[MayDegradeLight],
+            item 1 [Base.JawboneBovide] flags[Prop2],
+        }
+        outputs
+        {
+            item 1 Base.SharpBone_Long,
+            item 1 Base.HerbivoreTeeth,
+        }
+    }
+}

@@ -1,0 +1,34 @@
+module Base
+{
+    xuiSkin default
+    {
+        entity ES_BGC_DrillPress
+        {
+            LuaWindowClass   = ISEntityWindow,
+            LuaCanOpenWindow = BGC.canOpen,
+            DisplayName      = Standing Drill Press,
+            Icon             = Build_Grindstone,
+        }
+    }
+
+    entity BGC_StandingDrillPress
+    {
+        component UiConfig
+        {
+            xuiSkin = default,
+            entityStyle = ES_BGC_DrillPress,
+            uiEnabled = true,
+        }
+        component CraftBench
+        {
+            Recipes = StandingDrillPress,
+        }
+        component SpriteConfig
+        {
+            face E { layer { row = industry_02_268, } }
+            face S { layer { row = industry_02_269, } }
+            face W { layer { row = industry_02_270, } }
+            face N { layer { row = industry_02_271, } }
+        }
+    }
+}
